@@ -10,6 +10,7 @@
 | Comunicar con 2 dias de antelación si no puede asistir a una reunión | Todos | Cuando se realicen compromisos | Virtualmente |
 | Comunicar si existen impedimentos | Todos | En los dailys | Virtualmente |
 | Utilizar la metodologia de Scrum | Todos | Durante la realización del proyecto | Virtualmente |
+| Realizar planeación  | Todos | los dias lunes a las 9:30PM  | Virtualmente |
 | Calidad! |  |  |  |
 | Etica! |  |  |  |
 
