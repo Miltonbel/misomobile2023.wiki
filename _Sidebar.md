@@ -1,4 +1,4 @@
-### Sprint0
+### Sprint 0
 * [Contrato](Contrato)
 ----------
 ### Sprint 1
