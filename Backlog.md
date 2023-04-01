@@ -5,7 +5,7 @@
 | HU01 Consultar Catátalogo de álbumes     |H001-T1 Crear layout <br>H001-T2 Consumo de api backend <br>H001-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|5 ||
 | HU02 Consultar la información detallada de un álbum     |H002-T1 Crear layout <br>H002-T2 Consumo de api backend <br>H002-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3||
 | HU03 Consultar el listado de artistas     |H003-T1 Crear layout <br>H003-T2 Consumo de api backend <br>H003-T3 Integración con application view (Kotlin)<br>H003-T4 Pruebas unitarias<br>|5||
-| HU04 Consultar la información detallada de un artista     |H004-T1 Crear layout <br>H004-T2 Consumo de api backend <br>H004-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|5||
+| HU04 Consultar la información detallada de un artista     |H004-T1 Crear layout <br>H004-T2 Consumo de api backend <br>H004-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3||
 | HU07 Crear un álbum  |H001-T1 Crear layout <br>H005-T2 Consumo de api backend <br>H005-T3 Integración con application view (Kotlin)<br>H005-T4 Pruebas unitarias<br>|5||
 | HU08 Asociar tracks con un álbum    |H006-T1 Crear layout <br>H006-T2 Consumo de api backend <br>H006-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3||
 | HU10 Agregar artistas favoritos    |H007-T1 Crear layout <br>H007-T2 Consumo de api backend <br>H007-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3||
