@@ -2,6 +2,7 @@
 * [Contrato](Contrato)
 * [Prototipo](Prototipe)
 * [Backlog](Backlog)
+* [Evidencia Video Reunión](LinkReunión)
 ----------
 ### Sprint 1
 * [Estrategia de pruebas](estrategia-de-pruebas)
