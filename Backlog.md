@@ -9,4 +9,4 @@
 | HU07 Crear un álbum  |H001-T1 Crear layout <br>H005-T2 Consumo de api backend <br>H005-T3 Integración con application view (Kotlin)<br>H005-T4 Pruebas unitarias<br>|5||
 | HU08 Asociar tracks con un álbum    |H006-T1 Crear layout <br>H006-T2 Consumo de api backend <br>H006-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3||
 | HU10 Agregar artistas favoritos    |H007-T1 Crear layout <br>H007-T2 Consumo de api backend <br>H007-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3||
-| HU15 Agregar un álbum a un artista    |H008-T1 Crear layout <br>H001-T2 Consumo de api backend <br>H008-T3 Integración con application view (Kotlin)<br>H008-T4 Pruebas unitarias<br>|||
+| HU15 Agregar un álbum a un artista    |H008-T1 Crear layout <br>H001-T2 Consumo de api backend <br>H008-T3 Integración con application view (Kotlin)<br>H008-T4 Pruebas unitarias<br>|3||
