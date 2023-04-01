@@ -1,5 +1,7 @@
 ### Inception
 * [Contrato](Contrato)
+* [Prototipo](Prototipe)
+* [Backlog](Backlog)
 ----------
 ### Sprint 1
 * [Estrategia de pruebas](estrategia-de-pruebas)
