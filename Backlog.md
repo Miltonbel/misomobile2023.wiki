@@ -2,11 +2,11 @@
 
 |Nombre                      |Tareas|Estimación puntos de historia|Milestone|
 |----------------------------|----------------------------|----------------------------|----------------------------|
-| HU01 Consultar Catátalogo de álbumes     |H001-T1 Crear layout <br>H001-T2 Consumo de api backend <br>H001-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|5 | Larva - Sprint 1|
-| HU02 Consultar la información detallada de un álbum     |H002-T1 Crear layout <br>H002-T2 Consumo de api backend <br>H002-T3 Integración con application view (Kotlin)<br>H002-T4 Pruebas unitarias<br>|3|Larva - Sprint 1|
-| HU03 Consultar el listado de artistas     |H003-T1 Crear layout <br>H003-T2 Consumo de api backend <br>H003-T3 Integración con application view (Kotlin)<br>H003-T4 Pruebas unitarias<br>|5|Pupa - Sprint 2|
-| HU04 Consultar la información detallada de un artista     |H004-T1 Crear layout <br>H004-T2 Consumo de api backend <br>H004-T3 Integración con application view (Kotlin)<br>H001-T4 Pruebas unitarias<br>|3|Pupa - Sprint 2|
-| HU07 Crear un álbum  |H007-T1 Crear layout <br>H007-T2 Consumo de api backend <br>H007-T3 Integración con application view (Kotlin)<br>H007-T4 Pruebas unitarias<br>|8|Larva - Sprint 1|
-| HU08 Asociar tracks con un álbum    |H008-T1 Crear layout <br>H008-T2 Consumo de api backend <br>H008-T3 Integración con application view (Kotlin)<br>H008-T4 Pruebas unitarias<br>|3|Adulto - Sprint 3|
-| HU10 Agregar artistas favoritos    |H010-T1 Crear layout <br>H010-T2 Consumo de api backend <br>H010-T3 Integración con application view (Kotlin)<br>H010-T4 Pruebas unitarias<br>|8|Adulto - Sprint 3|
-| HU15 Agregar un álbum a un artista    |H015-T1 Crear layout <br>H015-T2 Consumo de api backend <br>H015-T3 Integración con application view (Kotlin)<br>H015-T4 Pruebas unitarias<br>|5|Adulto - Sprint 3|
+| HU01 Consultar Catátalogo de álbumes     |HU01-T1 Crear layout <br>HU01-T2 Consumo de api backend <br>HU01-T3 Integración con application view (Kotlin)<br>HU01-T4 Pruebas unitarias<br>|5 | Larva - Sprint 1|
+| HU02 Consultar la información detallada de un álbum     |HU02-T1 Crear layout <br>HU02-T2 Consumo de api backend <br>HU02-T3 Integración con application view (Kotlin)<br>HU02-T4 Pruebas unitarias<br>|3|Larva - Sprint 1|
+| HU03 Consultar el listado de artistas     |HU03-T1 Crear layout <br>HU03-T2 Consumo de api backend <br>HU03-T3 Integración con application view (Kotlin)<br>HU03-T4 Pruebas unitarias<br>|5|Pupa - Sprint 2|
+| HU04 Consultar la información detallada de un artista     |HU04-T1 Crear layout <br>HU04-T2 Consumo de api backend <br>HU04-T3 Integración con application view (Kotlin)<br>HU01-T4 Pruebas unitarias<br>|3|Pupa - Sprint 2|
+| HU07 Crear un álbum  |HU07-T1 Crear layout <br>HU07-T2 Consumo de api backend <br>HU07-T3 Integración con application view (Kotlin)<br>HU07-T4 Pruebas unitarias<br>|8|Larva - Sprint 1|
+| HU08 Asociar tracks con un álbum    |HU08-T1 Crear layout <br>HU08-T2 Consumo de api backend <br>HU08-T3 Integración con application view (Kotlin)<br>HU08-T4 Pruebas unitarias<br>|3|Adulto - Sprint 3|
+| HU10 Agregar artistas favoritos    |HU10-T1 Crear layout <br>HU10-T2 Consumo de api backend <br>HU10-T3 Integración con application view (Kotlin)<br>HU10-T4 Pruebas unitarias<br>|8|Adulto - Sprint 3|
+| HU15 Agregar un álbum a un artista    |HU15-T1 Crear layout <br>HU15-T2 Consumo de api backend <br>HU15-T3 Integración con application view (Kotlin)<br>HU15-T4 Pruebas unitarias<br>|5|Adulto - Sprint 3|
