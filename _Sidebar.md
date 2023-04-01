@@ -1,4 +1,4 @@
-### Sprint 0
+### Inception
 * [Contrato](Contrato)
 ----------
 ### Sprint 1
