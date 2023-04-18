@@ -12,6 +12,7 @@
 * [Archivo APK]()
 * [Readme]()
 * [Documentos de diseño/arquitectura]()
+* [Reuniones](reuniones-sprint-1)
 ----------
 ### Sprint 2
 * [Estrategia de pruebas](estrategia-de-pruebas)
