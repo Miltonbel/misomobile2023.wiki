@@ -1,5 +1,9 @@
 # Diseño de arquitectura 
 
+## Modelo de contexto
+![image](https://user-images.githubusercontent.com/111367151/235335482-4601304d-2e28-4dac-9095-c530ee631b0d.png)
+
+
 ## Modelo de componentes
 ![image](https://user-images.githubusercontent.com/111367151/235334699-63091116-311c-4dca-b9fe-0819aaa763dd.png)
 
