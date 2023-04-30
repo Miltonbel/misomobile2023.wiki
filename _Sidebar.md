@@ -3,7 +3,7 @@
 * [Prototipo](Prototipe)
 * [Backlog](Backlog)
 * [Reuniones](Evidencia-reuniones)
-* [Retrospectiva](https://github.com/Miltonbel/misomobile2023/wiki/Retrospectiva-inception)
+* [Retrospectiva](Retrospectiva-inception)
 
 ----------
 ### Sprint 1
