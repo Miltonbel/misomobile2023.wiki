@@ -3,7 +3,7 @@
 * [Prototipo](Prototipe)
 * [Backlog](Backlog)
 * [Reuniones](Evidencia-reuniones)
-* [Retrospectiva](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/EYuXZz-SDJVEk1c5d15cP5oBdRKSFML2isT1wPjvvz44CA?e=htBvqD)
+* [Retrospectiva](https://github.com/Miltonbel/misomobile2023/wiki/Retrospectiva-inception)
 
 ----------
 ### Sprint 1
