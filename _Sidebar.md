@@ -13,7 +13,7 @@
 * [Enlace a repositorio]()
 * [Archivo APK]()
 * [Readme]()
-* [Documentos de diseño/arquitectura]()
+* [Documentos de diseño/arquitectura](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
 * [Reuniones](reuniones-sprint-1)
 ----------
 ### Sprint 2
