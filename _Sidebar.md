@@ -8,8 +8,9 @@
 ----------
 ### Sprint 1
 
-* [Estrategia de pruebas](https://github.com/Miltonbel/misomobile2023/files/11305629/estrategia-pruebas.pdf)
-* [Artefactos de pruebas](https://github.com/Miltonbel/misomobile2023/files/11328461/Casos.de.pruebas.pdf)
+* [Estrategia de pruebas](https://github.com/Miltonbel/misomobile2023/files/11360326/estrategia-pruebas-Sprint1.pdf)
+* [Artefactos de pruebas](https://github.com/Miltonbel/misomobile2023/files/11360327/Casos.de.pruebas.-.Sprint1.pdf)
+
 * [Enlace a repositorio]()
 * [Archivo APK]()
 * [Readme]()
