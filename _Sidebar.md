@@ -16,6 +16,7 @@
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Documentos de diseño/arquitectura](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
 * [Reuniones](reuniones-sprint-1)
+* [Retrospectiva]()
 ----------
 ### Sprint 2
 * [Estrategia de pruebas]()
