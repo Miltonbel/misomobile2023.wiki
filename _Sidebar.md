@@ -25,7 +25,7 @@
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Documentos de diseño/arquitectura]()
-* [Reuniones](reuniones-sprint-2)
+* [Reuniones](Reuniones-sprint-2)
 ----------
 ### Sprint 3
 * [Estrategia de pruebas](estrategia-de-pruebas)
