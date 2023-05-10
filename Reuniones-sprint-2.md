@@ -1,1 +1,2 @@
 - 1° semana [video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/Ee1lT2Bq4BtLjENybrRYFUoB-afCzNrsHMJuGMJwO7BaBg?e=vLXLxq)
+- 2° semana [video]()
