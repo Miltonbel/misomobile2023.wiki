@@ -18,7 +18,7 @@
 ----------
 ### Sprint 2
 * [Arquitectura del sistema](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](EstrategiaS2)
 * [Evidencia de pruebas]()
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
