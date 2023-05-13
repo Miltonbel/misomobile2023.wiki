@@ -21,6 +21,7 @@
 ### Sprint 2
 * [Estrategia de pruebas]()
 * [Evidencia de pruebas]()
+* [Micro-Optimizaciones](microoptimizaciones)
 * [Enlace a repositorio](https://github.com/Miltonbel/misomobile2023)
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
