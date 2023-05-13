@@ -20,11 +20,11 @@
 * [Arquitectura del sistema](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
 * [Estrategia de pruebas]()
 * [Evidencia de pruebas]()
-* [Micro-Optimizaciones](microoptimizaciones)
-* [Enlace a repositorio](https://github.com/Miltonbel/misomobile2023)
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-2)
+* [Micro-Optimizaciones](microoptimizaciones)
+
 ----------
 ### Sprint 3
 * [Estrategia de pruebas](estrategia-de-pruebas)
