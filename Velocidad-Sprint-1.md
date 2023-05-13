@@ -7,3 +7,7 @@
 ## Grafica de velocidad
 ![image](https://github.com/Miltonbel/misomobile2023/assets/111300656/6f1e1326-29bc-40d3-9f49-27f319e78d91)
 
+## Reflexión 
+
+Se logro identificar que se sobrestimaron la mayoría de las tareas, dando como resultado un cumplimiento bastante superior al esperado o pactado inicialmente, esto nos da pie para ajustar e iterar para la planeación del siguiente sprint y tener resultados mas acordes y estables al resultado real.
+
