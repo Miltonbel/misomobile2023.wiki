@@ -23,8 +23,8 @@
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-2)
-* Reflexión de la estimación de la iteración 1
-* Gráfica de velocidad de la iteración 1
+* [Reflexión de la estimación del sprint 1]
+* [Gráfica de velocidad del sprint 1]
 * [Micro-Optimizaciones](microoptimizaciones)
 
 ----------
