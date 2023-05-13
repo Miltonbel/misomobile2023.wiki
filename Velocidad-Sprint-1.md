@@ -3,3 +3,7 @@
 
 ## Calculo de velocidad
 ![2](https://github.com/Miltonbel/misomobile2023/assets/111300656/d8a64c03-8be8-4185-a9ed-f9a1fd91e830)
+
+## Grafica de velocidad
+![image](https://github.com/Miltonbel/misomobile2023/assets/111300656/6f1e1326-29bc-40d3-9f49-27f319e78d91)
+
