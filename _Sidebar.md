@@ -11,7 +11,6 @@
 * [Arquitectura del sistema](arquitectura)
 * [Estrategia de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/Estrategia)
 * [Evidencia de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/Artefactos)
-* [Enlace a repositorio](https://github.com/Miltonbel/misomobile2023)
 * [Archivo APK](https://github.com/Miltonbel/misomobile2023/files/11389641/app-releaseV1.zip)
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](reuniones-sprint-1)
