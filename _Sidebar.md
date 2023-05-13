@@ -14,18 +14,17 @@
 * [Enlace a repositorio](https://github.com/Miltonbel/misomobile2023)
 * [Archivo APK](https://github.com/Miltonbel/misomobile2023/files/11389641/app-releaseV1.zip)
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
-* [Documentos de diseño/arquitectura](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
 * [Reuniones](reuniones-sprint-1)
 * [Retrospectiva](Retrospectiva-sprint-1)
 ----------
 ### Sprint 2
+* [Arquitectura del sistema](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
 * [Estrategia de pruebas]()
 * [Evidencia de pruebas]()
 * [Micro-Optimizaciones](microoptimizaciones)
 * [Enlace a repositorio](https://github.com/Miltonbel/misomobile2023)
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
-* [Documentos de diseño/arquitectura](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
 * [Reuniones](Reuniones-sprint-2)
 ----------
 ### Sprint 3
