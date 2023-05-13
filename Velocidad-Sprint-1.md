@@ -1,5 +1,3 @@
-# Velocidad Sprint 1
-
 ## Calculo de HU base
 ![1](https://github.com/Miltonbel/misomobile2023/assets/111300656/19219013-792f-4eb6-a2f3-58df72c5124f)
 
