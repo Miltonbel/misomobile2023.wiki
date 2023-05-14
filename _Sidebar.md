@@ -29,9 +29,9 @@
 
 ----------
 ### Sprint 3
-* [Estrategia de pruebas](estrategia-de-pruebas)
-* [Artefactos de pruebas ]()
-* [Enlace a repositorio](https://github.com/Miltonbel/misomobile2023)
+* [Arquitectura del sistema](https://github.com/Miltonbel/misomobile2023/wiki/arquitectura)
+* [Estrategia de pruebas](EstrategiaS2)
+* [Evidencia de pruebas](Evidencia-de-pruebas)
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
-* [Documentos de diseño/arquitectura]()
+* [Reuniones](Reuniones-sprint-2)
