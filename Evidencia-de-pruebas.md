@@ -45,3 +45,5 @@
 - Descripción: Verificar que se cargue correctamente el detalle de los álbumes.
 - Mas detalles en los [casos de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/EstrategiaS2)
 - Resultados: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/EZLSIr2DRIVNoMlNQ8sXw-0B4lSsVyrM1SLC0fPA9kVymw?e=vPyExb)
+
+Nota: Para la ejecución de pruebas E2E se recomienda reiniciar la base de datos cada que se ejecute un escenario de pruebas. 
