@@ -2,7 +2,7 @@
 
 ### Escenario de prueba 1:
 
-- Historias de usuario involucradas: HU007 y HU01
+- Historias de usuario involucradas: HU07 y HU01
 - Descripción: Verificar que se cargue correctamente el catálogo de álbumes
 - Mas detalles en el los [casos de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/EstrategiaS2)
 - Resultados: [Video]()
