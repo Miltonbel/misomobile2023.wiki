@@ -1,4 +1,4 @@
-## Unitarias manuales
+# Unitarias manuales
 
 ### HU01
 - Descripción: Verificar que se cargue correctamente el catálogo de álbumes
@@ -26,7 +26,7 @@
 - Resultados: [Video]()
 
 
-## E2E Automatizadas
+# E2E Automatizadas
 
 ### Escenario de prueba 1:
 - Historias de usuario involucradas: HU07 y HU01
