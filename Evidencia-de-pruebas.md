@@ -3,7 +3,7 @@
 ### HU01
 - Descripción: Verificar que se cargue correctamente el catálogo de álbumes
 - Mas detalles en los [casos de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/EstrategiaS2)
-- Resultados: [Video]()
+- Resultados: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/EdOcuRAK_zpDiDPzMp-9pzoBhqPgsxc_PeAIA-A1-wc0HQ?e=deqlRd)
 
 ### HU02
 - Descripción: Verificar que se cargue correctamente el catálogo de álbumes
