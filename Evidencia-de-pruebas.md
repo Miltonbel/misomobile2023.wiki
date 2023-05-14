@@ -8,7 +8,7 @@
 ### HU02
 - Descripción: Verificar que se pueda navegar al detalle de un álbum y se despliegue la información de detalle correctamente
 - Mas detalles en los [casos de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/EstrategiaS2)
-- Resultados: [Video]()
+- Resultados: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/ERAd1jECfo9PvVJA1LUyH_UBfRvhEPPpV1zo_aO8eHSfXg?e=XVburj)
 
 ### HU03
 - Descripción: Verificar que se pueda consultar el listado de artistas correctamente.
