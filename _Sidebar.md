@@ -21,7 +21,7 @@
 * [Estrategia de pruebas](EstrategiaS2)
 * [Evidencia de pruebas](Evidencia-de-pruebas)
 * [Evidencia de perfilamiento](EvidenceProfileS2)
-* [Archivo APK]()
+* [Archivo APK](https://files.slack.com/files-pri/T016SMWPSQ5-F057A6SV095/download/app-debug.apk?origin_team=T016SMWPSQ5)
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-2)
 * [Gráfica de velocidad y reflexión de la estimación del sprint 1](Velocidad-Sprint-1)
