@@ -21,7 +21,7 @@
 * [Estrategia de pruebas](EstrategiaS2)
 * [Evidencia de pruebas](Evidencia-de-pruebas)
 * [Evidencia de perfilamiento](EvidenceProfileS2)
-* [Archivo APK]()
+* [Archivo APK](https://github.com/Miltonbel/misomobile2023/files/11474267/app-release.zip)
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-2)
 * [Gráfica de velocidad y reflexión de la estimación del sprint 1](Velocidad-Sprint-1)
