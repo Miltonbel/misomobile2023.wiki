@@ -34,4 +34,4 @@
 * [Evidencia de pruebas](Evidencia-de-pruebas)
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
-* [Reuniones](Reuniones-sprint-2)
+* [Reuniones](Reuniones-sprint-3)
