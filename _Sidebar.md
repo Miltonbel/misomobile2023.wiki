@@ -26,6 +26,7 @@
 * [Reuniones](Reuniones-sprint-2)
 * [Gráfica de velocidad y reflexión de la estimación del sprint 1](Velocidad-Sprint-1)
 * [Micro-optimizaciones](microoptimizaciones)
+* [Retrospectiva](Retrospectiva-sprint-2)
 
 ----------
 ### Sprint 3
