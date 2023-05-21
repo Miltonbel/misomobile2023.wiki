@@ -1,5 +1,5 @@
 ### Video
-[Grabación](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/EY6_40DOC0RPsSbhoGJXBiMB2hiwX7enr9Pp8EfNEYdsFg?e=JPzerm)
+[Grabación]()
 
 ### Conclusiones 
-![image](https://user-images.githubusercontent.com/111300656/235457677-1afeb77f-a7bb-47c2-9dd8-11f2c9dfedde.png)
+![retro](https://github.com/Miltonbel/misomobile2023/assets/111300656/2d39d734-3356-46c8-8120-ad5f2c74d7e2)
