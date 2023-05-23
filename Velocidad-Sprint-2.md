@@ -5,7 +5,7 @@
 ![2](https://github.com/Miltonbel/misomobile2023/assets/111300656/975e97fa-c3d7-4dc2-a92d-faf98c415fe8)
 
 ## Grafica de velocidad
-![image](https://github.com/Miltonbel/misomobile2023/assets/111300656/6f1e1326-29bc-40d3-9f49-27f319e78d91)
+![image](https://github.com/Miltonbel/misomobile2023/assets/111300656/dd7ca18c-a428-458d-936d-2e0711679808)
 
 ## Reflexión 
 
