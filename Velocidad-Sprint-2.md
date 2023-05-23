@@ -9,6 +9,9 @@
 
 ## Reflexión 
 
-Se logro identificar que se sobrestimaron la mayoría de las tareas, dando como resultado un cumplimiento bastante superior al esperado o pactado inicialmente, esto nos da pie para ajustar e iterar para la planeación del siguiente sprint y tener resultados mas acordes y estables al resultado real.
+Se cumplió con la totalidad del sprint, se tuvo un resultado mas acorde de los esperado versus lo real, es decir, la estimación de las tareas fue más acorde a lo que se evidencia en tiempo consumido.
 
-Resaltamos que dicha desviación es basada en el desconocimiento inicial con tecnologías móviles y en especifico con Android y el lenguaje kotlin, gracias a lo aprendido se tendrá mejor contexto de las tareas y su esfuerzo para ser mas efectivos y acertados.
+Se resalta que la mejora en los resultados y estimaciones fue por tener un entendimiento mas claro y profundo de las tareas y el tiempo que amerita cada tarea relacionada con las historias de usuario.
+
+En conclusión el conocimiento de los lenguajes, tecnologías y edemas, es vital para una buena ple nación y así mismo un buen resultado.
+
