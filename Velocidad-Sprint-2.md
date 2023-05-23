@@ -13,5 +13,5 @@ Se cumplió con la totalidad del sprint, se tuvo un resultado mas acorde de los 
 
 Se resalta que la mejora en los resultados y estimaciones fue por tener un entendimiento mas claro y profundo de las tareas y el tiempo que amerita cada tarea relacionada con las historias de usuario.
 
-En conclusión el conocimiento de los lenguajes, tecnologías y edemas, es vital para una buena ple nación y así mismo un buen resultado.
+En conclusión el conocimiento de los lenguajes, tecnologías y demás, es vital para una buena ple nación y así mismo un buen resultado.
 
