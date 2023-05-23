@@ -9,9 +9,10 @@
 
 ## Reflexión 
 
-Se cumplió con la totalidad del sprint, se tuvo un resultado mas acorde de los esperado versus lo real, es decir, la estimación de las tareas fue más acorde a lo que se evidencia en tiempo consumido.
+Se cumplió con la totalidad del sprint, se tuvo un resultado mucho más acorde teniendo en cuenta lo esperado versus lo real, es decir, la estimación de las tareas fue más acertada que en el sprint pasado, eso se evidencia en el tiempo gastado en las HU.
 
-Se resalta que la mejora en los resultados y estimaciones fue por tener un entendimiento mas claro y profundo de las tareas y el tiempo que amerita cada tarea relacionada con las historias de usuario.
+Se resalta que la mejora en los resultados y estimaciones fue por tener un entendimiento mas claro y profundo de android y kotiln.
 
-En conclusión el conocimiento de los lenguajes, tecnologías y demás, es vital para una buena ple nación y así mismo un buen resultado.
+En conclusión, el conocimiento de los lenguajes, tecnologías y demás, es vital para una buena planeación y así mismo un buen resultado.
+
 
