@@ -1,8 +1,8 @@
 ## Calculo de HU base
-![1](https://github.com/Miltonbel/misomobile2023/assets/111300656/19219013-792f-4eb6-a2f3-58df72c5124f)
+![1](https://github.com/Miltonbel/misomobile2023/assets/111300656/8418f659-c6b6-4a1d-8ce7-5ffe95456f13)
 
 ## Calculo de velocidad
-![2](https://github.com/Miltonbel/misomobile2023/assets/111300656/d8a64c03-8be8-4185-a9ed-f9a1fd91e830)
+![2](https://github.com/Miltonbel/misomobile2023/assets/111300656/975e97fa-c3d7-4dc2-a92d-faf98c415fe8)
 
 ## Grafica de velocidad
 ![image](https://github.com/Miltonbel/misomobile2023/assets/111300656/6f1e1326-29bc-40d3-9f49-27f319e78d91)
