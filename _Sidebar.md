@@ -39,3 +39,4 @@
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-3)
 * [Gráfica de velocidad y reflexión de la estimación del sprint 2](Velocidad-Sprint-2)
+* [Micro-optimizaciones](microoptimizaciones2)
