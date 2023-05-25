@@ -1,5 +1,3 @@
-## Micro-Optimizaciones
-
 * Se adiciono el uso de memoria cache para las imágenes y las peticiones.
 * Se ajustaron tipos de variables var por val.
 * Se removieron los comentarios para reducir el tamaño del APK.
