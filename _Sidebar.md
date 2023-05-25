@@ -34,6 +34,7 @@
 * [Estrategia de pruebas](EstrategiaS3)
 * [Evidencia de pruebas](Evidencia-de-pruebas)
 * [Evidencia de perfilamiento](EvidenceProfileS3)
+* [Evidencia pruebas aleatorias y de exploración sistemica](pruebass3)
 * [Archivo APK]()
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-3)
