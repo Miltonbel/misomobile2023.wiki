@@ -36,7 +36,7 @@
 * [Evidencia de perfilamiento](EvidenceProfileS3)
 * [Evidencia pruebas aleatorias y de exploración sistemica](Pruebas-de-reconocimiento-con-Monkey-y-Firebase-Testlab)
 * [Evidencia pruebas de accesibilidad](Pruebas-de-accesibilidad)
-* [Archivo APK]()
+* [Archivo APK](https://github.com/Miltonbel/misomobile2023/files/11571378/app-debug.zip)
 * [Readme](https://github.com/Miltonbel/misomobile2023/blob/main/README.md)
 * [Reuniones](Reuniones-sprint-3)
 * [Gráfica de velocidad y reflexión de la estimación del sprint 2](Velocidad-Sprint-2)
