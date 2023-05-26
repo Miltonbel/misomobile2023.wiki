@@ -1,5 +1,8 @@
 ## Ajustes y buenas practicas 
 
+### Las practicas implementadas durante el sprint anterior no hacen parte del detalle de esta página, para consultarlas por favor diríjase a [Micro optimizaciones Sprint 2](microoptimizaciones)
+
+
 * Se utilizó memoria caché para almacenar temporalmente las imágenes y las respuestas de las peticiones, permitiendo un acceso más rápido en futuras solicitudes. Como resultado, se redujo la carga en el servidor y se mejoró el rendimiento general de la aplicación. Además, al disminuir la cantidad de solicitudes de red, se logró reducir el consumo de datos y mejorar la experiencia del usuario al cargar contenido de manera más eficiente.
 
 * Se ajustaron los tipos de variables de "var" a "val", estableciendo que el valor no cambiará después de su asignación inicial. Esta modificación promovió la inmutabilidad en el código, lo cual brindó beneficios en términos de claridad, seguridad y rendimiento. Al utilizar variables inmutables, se evitó la posibilidad de cambios accidentales o inesperados en los datos, lo que facilitó el razonamiento sobre el comportamiento del programa y ayudó en la detección de errores.
