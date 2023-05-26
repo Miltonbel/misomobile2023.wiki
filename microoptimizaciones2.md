@@ -1,8 +1,14 @@
-* Se adiciono el uso de memoria cache para las imágenes y las peticiones.
-* Se ajustaron tipos de variables var por val.
-* Se removieron los comentarios para reducir el tamaño del APK.
-* Se realizaron recomendaciones sugeridas por Lint.
+## Ajustes y buenas practicas 
 
+Se utilizó memoria caché para almacenar temporalmente las imágenes y las respuestas de las peticiones, permitiendo un acceso más rápido en futuras solicitudes. Como resultado, se redujo la carga en el servidor y se mejoró el rendimiento general de la aplicación. Además, al disminuir la cantidad de solicitudes de red, se logró reducir el consumo de datos y mejorar la experiencia del usuario al cargar contenido de manera más eficiente.
+
+Se ajustaron los tipos de variables de "var" a "val", estableciendo que el valor no cambiará después de su asignación inicial. Esta modificación promovió la inmutabilidad en el código, lo cual brindó beneficios en términos de claridad, seguridad y rendimiento. Al utilizar variables inmutables, se evitó la posibilidad de cambios accidentales o inesperados en los datos, lo que facilitó el razonamiento sobre el comportamiento del programa y ayudó en la detección de errores.
+
+Se removieron los comentarios para reducir el tamaño del APK resultante. Aunque los comentarios son útiles para explicar el código y hacerlo más legible para los desarrolladores, en la fase final del desarrollo se decidió eliminarlos. Esta acción permitió reducir el tamaño del archivo APK, lo cual tiene beneficios al descargar e instalar la aplicación más rápidamente en los dispositivos de los usuarios. Además, se mejoró la experiencia de instalación y se redujo el consumo de datos.
+
+Se aplicaron las recomendaciones sugeridas por Lint, una herramienta de análisis de código estática. Siguiendo estas recomendaciones, se mejoró la calidad del código y se logró una mayor consistencia en el proyecto. Esto resultó en un código más limpio, menos propenso a errores y más fácil de mantener en el futuro. Al realizar estas acciones, se pudo aprovechar al máximo las capacidades de Lint para identificar y corregir posibles problemas y prácticas de codificación no óptimas en el código fuente.
+
+## Evidencias
 
 **Detalle de los commits realizados:**
 
