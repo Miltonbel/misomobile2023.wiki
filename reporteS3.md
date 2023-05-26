@@ -13,8 +13,8 @@
 
 ## Resultados
 
-* [antes](profileS2)
-* [después](Despues_s2)
+* [antes](ReporteS2)
+* [después](Despues_s3)
 
 ### Conclusiones Uso de CPU
 
@@ -24,22 +24,29 @@ a continuación, el resumen de los resultados
 
 | HU  | antes  | después  |
 |---|---|---|
-| listar albumes  | 80%  | 10%  |
-| detalle album  | 28%  | 8% |
-| listar artistas  | 34%  | 10%  |
-| detalle artistas  | 28%  | 8% |
-| crear album  | 48%  | 12%  |
+| listar albumes  | 10%  | %  |
+| detalle album  | 8%  | % |
+| listar artistas  | 10%  | %  |
+| detalle artistas  | 8%  | % |
+| crear album  | 12%  | %  |
+| crear artista  | -  | %  |
+| asociar canción a album  | -  | %  |
+| asociar album a artista  | -  | %  |
 
 ### Conclusiones uso de memoria
 Las micro-optimizaciones aplicadas, permitieron mejorar el uso de memoria en todos los componentes de la aplicación, lo que permite confirmar, que las buenas practicas de programación, evitar generar las referencias fuertes por medio de variables y la reducción del uso de ciclos for por mecanismos de mapping iterables, son amigables con la memoria.
 
 | HU  | antes  | después  |
 |---|---|---|
-| listar albumes  | 107MB  | 99.8MB  |
-| detalle album  | 108MB  | 101.4MB |
-| listar artistas  | 115.4MB | 104.8MB  |
-| detalle artistas  | 115.1MB  | 106.2MB |
-| crear album  | 128MB  | 112.1MB | 
+| listar albumes  | 99.8MB  | MB  |
+| detalle album  | 101.4MB  | MB |
+| listar artistas  | 104.8MB | MB  |
+| detalle artistas  | 106.2MB  | MB |
+| crear album  | 112.1MB  | MB |
+| crear artista  | -  | MB  |
+| asociar canción a album  | -  | MB  |
+| asociar album a artista  | -  | MB  |
+ 
 
 
 
