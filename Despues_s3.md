@@ -118,45 +118,78 @@
 * Clic en crear
 <img width="412" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/9ad8c173-c0b4-4cec-9b37-7df1d733c9bc">
 
+
 ## Asociar album a artista
 
 ### General
 
-* Clic 
+* Clic asociar album a artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/6bc3a1ff-6c7c-448a-9303-da4bf15b5106)
 
-* Clic 
+* Clic Albúm
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/42fd43ea-2871-4fe5-ac1e-360640dbbe47)
+
+* Clic crear
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/79d3b3c0-e52c-4611-b217-cefaf971829e)
+
 ### CPU
 
-* Clic 
+* Clic asociar album a artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/26d900c0-6488-4419-bb4f-b5aded77710a)
 
-* Clic 
+* Clic Albúm
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/0be7b604-6669-4a85-a1a2-51074fd2e587)
 
+* Clic crear
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/717532b3-6cdc-49fc-b0af-09fbab331def)
 
 ### Memory and Energy
 
-* Clic 
+* Clic asociar canción a album
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/f635c105-1a94-452c-ad7f-ca6bb66ccb37)
 
-* Clic 
+* Clic Albúm
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/9768be0e-d3af-4183-926b-cda785b16eda)
 
-## Asociar canción a album
+* Clic crear
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/da0b8df4-0458-4c5f-bf3b-17c963c3bc9e)
+
+
+## Asociar album a artista
 
 ### General
 
-* Clic 
+* Clic asociar album a artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/ac4873c4-5e68-40f4-a3ee-8cd679ecb745)
 
-* Clic 
+* Clic artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/6ffa8d56-c790-455c-a2dd-52137411d1ce)
+
+* Clic en album
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/6c28cfa3-37cf-4873-8334-9a35c106fd80)
+
+
 ### CPU
 
-* Clic 
+* Clic asociar album a artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/15c729d0-c86b-4efd-8b38-0019ea55449f)
 
-* Clic 
+* Clic artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/afb9de94-88fb-4c61-a6d5-6c234b85447b)
+* Clic en album
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/81dc421b-81e9-42c2-85b4-7bc5230ef839)
+
 
 
 ### Memory and Energy
 
-* Clic 
+* Clic asociar album a artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/4e35be60-bfcc-4830-b348-f86375213d8d)
 
-* Clic 
+* Clic artista
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/8d564ad0-9b0a-4ede-b882-e0c3ea77f65c)
+* Clic en album
+![image](https://github.com/Miltonbel/misomobile2023/assets/111367151/18a72acf-c40a-4df4-8605-2116790fbb5d)
 
 
 
