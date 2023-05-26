@@ -1,6 +1,6 @@
 # Estrategia de pruebas
 
-[Estrategia-pruebas.pdf](https://github.com/Miltonbel/misomobile2023/files/11469945/estrategia-pruebas-S2.pdf)
+[Estrategia-pruebas.pdf](https://github.com/Miltonbel/misomobile2023/files/11570734/estrategia-pruebas-S3.pdf)
 
 # Casos de pruebas
 
