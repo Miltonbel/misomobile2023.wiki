@@ -2,5 +2,5 @@
 
 * Antes de ajustes [Perfilamiento](ProfileS2)
 * Despues de ajustes [Perfilamiento](Despues_s2)
-* Reporte [Perfilamiento](reporte)
+* Reporte [Perfilamiento](reporteS2)
 
