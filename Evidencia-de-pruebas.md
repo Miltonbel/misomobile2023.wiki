@@ -4,7 +4,7 @@
 - Mas detalles en los [casos de pruebas](https://github.com/Miltonbel/misomobile2023/wiki/EstrategiaS2)
 - Resultados: [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/l_santa_uniandes_edu_co/EQsdfnJmiAdEhi0Na-aygdIBOnodijq9Z39_DD4MzvQjgg?e=PxU2RL)
 
-Nota: Para la ejecución de pruebas E2E se recomienda reiniciar la base de datos cada que se ejecute un escenario de pruebas. 
+### Nota: **Para la ejecución de pruebas E2E se debe reiniciar la base de datos cada que se ejecute un escenario de pruebas, adicional el dispositivo donde se realicen, debe estar en idioma español.** 
 
 
 # Unitarias manuales
