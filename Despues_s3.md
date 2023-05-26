@@ -91,5 +91,73 @@
 * Clic en crear álbum
 <img width="344" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/f0df65fe-6b0a-46af-ab79-407529a1ee73">
 
+## Crear artista
+
+### General
+
+
+* Clic en crear artista
+<img width="366" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/f49d72c8-9c54-46a1-9b23-b2d759636216">
+
+* Clic en crear
+<img width="428" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/b77baddb-7754-4385-9e15-1e5c3b992ad0">
+
+### CPU
+
+* Clic en crear artista
+<img width="331" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/465715d6-84cf-4cdf-81f1-d1b682062b9a">
+
+* Clic en crear
+<img width="417" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/dadaed9b-b564-4c77-835c-d3ad895022c2">
+
+### Memory and Energy
+
+* Clic en crear artista
+<img width="315" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/6e97eecc-c5cf-476a-98b7-37eb97340258">
+
+* Clic en crear
+<img width="412" alt="image" src="https://github.com/Miltonbel/misomobile2023/assets/111367151/9ad8c173-c0b4-4cec-9b37-7df1d733c9bc">
+
+## Asociar album a artista
+
+### General
+
+* Clic 
+
+* Clic 
+### CPU
+
+* Clic 
+
+* Clic 
+
+
+### Memory and Energy
+
+* Clic 
+
+* Clic 
+
+## Asociar canción a album
+
+### General
+
+* Clic 
+
+* Clic 
+### CPU
+
+* Clic 
+
+* Clic 
+
+
+### Memory and Energy
+
+* Clic 
+
+* Clic 
+
+
 
 
